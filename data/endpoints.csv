@@ -1,0 +1,11 @@
+variant,first_week,last_week,first_price,last_price
+Tracked menu,2024-06-24,2026-10-05,6,0.13125
+Capture age at most 6 days,2024-06-24,2026-10-05,6,0.1375
+Capture age at most 30 days,2024-06-24,2026-10-05,6,0.1375
+Capture age at most 60 days,2024-06-24,2026-10-05,6,0.1375
+Carry 120 days despite omission,2024-06-24,2026-10-05,6,0.13125
+Legacy lower threshold,2024-06-24,2026-10-05,6,0.13125
+Candidate lower CI endpoint,2024-06-24,2026-10-05,6,0.13125
+Candidate upper CI endpoint,2024-06-24,2026-10-05,5.25,0.13125
+Tracked menu on common channel dates,2024-07-01,2026-10-12,6,0.13125
+OpenRouter,2024-07-01,2026-10-12,6,0.036

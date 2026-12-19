@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Keep manuscripts and supporting documents outside this repository.
+*.[pP][dD][fF]
+*.tex
+*.bib
+*.cff
+paper/
